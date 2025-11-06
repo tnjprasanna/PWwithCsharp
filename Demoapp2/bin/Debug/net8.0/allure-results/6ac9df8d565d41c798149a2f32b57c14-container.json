@@ -1,0 +1,43 @@
+{
+  "uuid": "0aa63d43-8310-4860-9df7-cbc881d3afa4",
+  "children": [
+    "b2fc2385-a3e8-4b21-9fa2-672612ecb26d"
+  ],
+  "befores": [
+    {
+      "name": "PlaywrightHooks.BeforeTest()",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506670623,
+      "stop": 1757506672865
+    }
+  ],
+  "afters": [
+    {
+      "name": "PlaywrightHooks.AfterTest()",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506682357,
+      "stop": 1757506682732
+    }
+  ],
+  "links": [],
+  "start": 1757506670610,
+  "stop": 1757506682732
+}

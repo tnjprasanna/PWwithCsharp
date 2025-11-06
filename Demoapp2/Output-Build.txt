@@ -1,0 +1,24 @@
+﻿Build started at 10:35...
+1>------ Build started: Project: Demoapp2, Configuration: Debug Any CPU ------
+1>C:\Users\PVHASINI\source\repos\Demoapp2\stepDefenitions\LoginStepDefinitions.cs(24,16,24,36): warning CS8618: Non-nullable field '_loginPage' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\stepDefenitions\AddressBookStepDefinitions.cs(20,13,20,58): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\Pages\AddressBookPage.cs(10,30,10,35): warning CS8618: Non-nullable field '_page' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\stepDefenitions\AddressBookStepDefinitions.cs(38,27,38,54): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\stepDefenitions\AddressBookStepDefinitions.cs(14,33,14,49): warning CS8618: Non-nullable field '_addressBookPage' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\Utilis\PlaywrightUtils.cs(13,36,13,47): warning CS8618: Non-nullable field '_playwright' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\Utilis\PlaywrightUtils.cs(14,33,14,41): warning CS8618: Non-nullable field '_browser' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\Utilis\PlaywrightUtils.cs(16,33,16,36): warning CS8618: Non-nullable field 'loc' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\PlaywrightHooks.cs(57,13,57,103): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\stepDefenitions\LoginStepDefinitions.cs(70,13,70,42): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\stepDefenitions\LoginStepDefinitions.cs(76,13,76,46): warning CS4014: Because this call is not awaited, execution of the current method continues before the call is completed. Consider applying the 'await' operator to the result of the call.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\PlaywrightHooks.cs(16,35,16,46): warning CS8618: Non-nullable field '_playwright' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\PlaywrightHooks.cs(17,32,17,40): warning CS8618: Non-nullable field '_browser' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\PlaywrightHooks.cs(18,39,18,47): warning CS8618: Non-nullable field '_context' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\PlaywrightHooks.cs(19,29,19,34): warning CS8618: Non-nullable field '_page' must contain a non-null value when exiting constructor. Consider declaring the field as nullable.
+1>C:\Users\PVHASINI\source\repos\Demoapp2\Utilis\PlaywrightUtils.cs(13,36,13,47): warning CS0169: The field 'PlaywrightUtils._playwright' is never used
+1>C:\Users\PVHASINI\source\repos\Demoapp2\Utilis\PlaywrightUtils.cs(14,33,14,41): warning CS0169: The field 'PlaywrightUtils._browser' is never used
+1>AspectInjector|2.8.1: Found 0 aspects, 0 injections
+1>Demoapp2 -> C:\Users\PVHASINI\source\repos\Demoapp2\bin\Debug\net8.0\Demoapp2.dll
+1>Done building project "Demoapp2.csproj".
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 10:35 and took 02.413 seconds ==========

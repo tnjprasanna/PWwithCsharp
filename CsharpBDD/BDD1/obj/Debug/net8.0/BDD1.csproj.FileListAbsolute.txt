@@ -1,0 +1,7 @@
+C:\Users\PVHASINI\source\repos\CsharpBDD\BDD1\obj\Debug\net8.0\BDD1.csproj.AssemblyReference.cache
+C:\Users\PVHASINI\source\repos\CsharpBDD\BDD1\obj\Debug\net8.0\BDD1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PVHASINI\source\repos\CsharpBDD\BDD1\obj\Debug\net8.0\BDD1.gentestingplatformentrypointinputcache.cache
+C:\Users\PVHASINI\source\repos\CsharpBDD\BDD1\obj\Debug\net8.0\BDD1.genautoregisteredextensionsinputcache.cache
+C:\Users\PVHASINI\source\repos\CsharpBDD\BDD1\obj\Debug\net8.0\BDD1.AssemblyInfoInputs.cache
+C:\Users\PVHASINI\source\repos\CsharpBDD\BDD1\obj\Debug\net8.0\BDD1.AssemblyInfo.cs
+C:\Users\PVHASINI\source\repos\CsharpBDD\BDD1\obj\Debug\net8.0\BDD1.csproj.CoreCompileInputs.cache

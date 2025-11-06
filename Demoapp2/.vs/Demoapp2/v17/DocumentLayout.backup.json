@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\locators\\addressbooklocators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:locators\\addressbooklocators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\pages\\addressbookpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:pages\\addressbookpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\stepdefenitions\\loginstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:stepdefenitions\\loginstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\stepdefenitions\\addressbookstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:stepdefenitions\\addressbookstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\features\\02_addressbook.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:features\\02_addressbook.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\locators\\loginlocators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:locators\\loginlocators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\helper\\encryptionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:helper\\encryptionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\config\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:config\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\utilis\\playwrightutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:utilis\\playwrightutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|c:\\users\\pvhasini\\source\\repos\\demoapp2\\utilis\\stringencryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB7C9FD-D9AC-4CB8-B1F0-0DA5BC2159B3}|Demoapp2.csproj|solutionrelative:utilis\\stringencryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Pages\\LoginPage.cs",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Pages\\LoginPage.cs",
+              "RelativeToolTip": "Pages\\LoginPage.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:15:36.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StringEncryptor.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Utilis\\StringEncryptor.cs",
+              "RelativeDocumentMoniker": "Utilis\\StringEncryptor.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Utilis\\StringEncryptor.cs",
+              "RelativeToolTip": "Utilis\\StringEncryptor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:14:13.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EncryptionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Helper\\EncryptionHelper.cs",
+              "RelativeDocumentMoniker": "Helper\\EncryptionHelper.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Helper\\EncryptionHelper.cs",
+              "RelativeToolTip": "Helper\\EncryptionHelper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:13:29.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Config\\App.config",
+              "RelativeDocumentMoniker": "Config\\App.config",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Config\\App.config",
+              "RelativeToolTip": "Config\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-10T12:13:16.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlaywrightUtils.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Utilis\\PlaywrightUtils.cs",
+              "RelativeDocumentMoniker": "Utilis\\PlaywrightUtils.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Utilis\\PlaywrightUtils.cs",
+              "RelativeToolTip": "Utilis\\PlaywrightUtils.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T11:45:18.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddressBookPage.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Pages\\AddressBookPage.cs",
+              "RelativeDocumentMoniker": "Pages\\AddressBookPage.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Pages\\AddressBookPage.cs",
+              "RelativeToolTip": "Pages\\AddressBookPage.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T11:44:30.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddressBookLocators.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Locators\\AddressBookLocators.cs",
+              "RelativeDocumentMoniker": "Locators\\AddressBookLocators.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Locators\\AddressBookLocators.cs",
+              "RelativeToolTip": "Locators\\AddressBookLocators.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T11:44:22.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginLocators.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Locators\\LoginLocators.cs",
+              "RelativeDocumentMoniker": "Locators\\LoginLocators.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Locators\\LoginLocators.cs",
+              "RelativeToolTip": "Locators\\LoginLocators.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:35:56.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "02_AddressBook.feature",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Features\\02_AddressBook.feature",
+              "RelativeDocumentMoniker": "Features\\02_AddressBook.feature",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\Features\\02_AddressBook.feature",
+              "RelativeToolTip": "Features\\02_AddressBook.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-02T14:35:27.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddressBookStepDefinitions.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\stepDefenitions\\AddressBookStepDefinitions.cs",
+              "RelativeDocumentMoniker": "stepDefenitions\\AddressBookStepDefinitions.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\stepDefenitions\\AddressBookStepDefinitions.cs",
+              "RelativeToolTip": "stepDefenitions\\AddressBookStepDefinitions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:16:58.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginStepDefinitions.cs",
+              "DocumentMoniker": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\stepDefenitions\\LoginStepDefinitions.cs",
+              "RelativeDocumentMoniker": "stepDefenitions\\LoginStepDefinitions.cs",
+              "ToolTip": "C:\\Users\\PVHASINI\\source\\repos\\Demoapp2\\stepDefenitions\\LoginStepDefinitions.cs",
+              "RelativeToolTip": "stepDefenitions\\LoginStepDefinitions.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvz0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T11:59:33.439Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

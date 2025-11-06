@@ -1,0 +1,185 @@
+{
+  "uuid": "b2fc2385-a3e8-4b21-9fa2-672612ecb26d",
+  "historyId": "e3e13a66194581559564b04e581411ed",
+  "testCaseId": "b9c3ee795f8b18516268a317a77fd97a",
+  "fullName": "Demoapp2/Features/02_AddressBook/Add the New Address",
+  "labels": [
+    {
+      "name": "host",
+      "value": "MOHAN-THIYAGARA"
+    },
+    {
+      "name": "thread",
+      "value": "NUnit.Fw.NonParallelWorker"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "Reqnroll"
+    },
+    {
+      "name": "package",
+      "value": "Features.02_AddressBook"
+    },
+    {
+      "name": "feature",
+      "value": "02_AddressBook"
+    },
+    {
+      "name": "tag",
+      "value": "Test2"
+    },
+    {
+      "name": "story",
+      "value": "CreateLabels"
+    },
+    {
+      "name": "epic",
+      "value": "WebInterface"
+    }
+  ],
+  "links": [],
+  "name": "Add the New Address",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "Given Enter the valid role \"Admin\"",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506672880,
+      "stop": 1757506680168
+    },
+    {
+      "name": "When click the loginbutton",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506680170,
+      "stop": 1757506680175
+    },
+    {
+      "name": "Given Click the addressBook link",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506680175,
+      "stop": 1757506680179
+    },
+    {
+      "name": "Given Enter the details \"Suresh\", \"Kumar\", \"HCL\", \"21, West Street\", \"Chennai\", \"603251\", \"India\", \"Tamil Nadu\"",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506680182,
+      "stop": 1757506682008
+    },
+    {
+      "name": "When Click Continue",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506682009,
+      "stop": 1757506682336
+    },
+    {
+      "name": "Then validate the alert message",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1757506682338,
+      "stop": 1757506682340
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "firstName",
+      "value": "\"Suresh\"",
+      "excluded": false
+    },
+    {
+      "name": "lastName",
+      "value": "\"Kumar\"",
+      "excluded": false
+    },
+    {
+      "name": "company",
+      "value": "\"HCL\"",
+      "excluded": false
+    },
+    {
+      "name": "address1",
+      "value": "\"21, West Street\"",
+      "excluded": false
+    },
+    {
+      "name": "city",
+      "value": "\"Chennai\"",
+      "excluded": false
+    },
+    {
+      "name": "postCode",
+      "value": "\"603251\"",
+      "excluded": false
+    },
+    {
+      "name": "country",
+      "value": "\"India\"",
+      "excluded": false
+    },
+    {
+      "name": "region",
+      "value": "\"Tamil Nadu\"",
+      "excluded": false
+    }
+  ],
+  "start": 1757506672867,
+  "stop": 1757506682349
+}

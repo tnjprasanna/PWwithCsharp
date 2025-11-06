@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "Xm4KXmgUOKXp04A7HkSGf5WOYpTnlZI9a3ouFaDQudMTh7QJAh748XMCFwX/tXam+oRu2V3T3cOiyMaPjekJoA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PVHASINI\\source\\repos\\PlaywrightDemo\\PlaywrightDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PVHASINI\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
+    "C:\\Users\\PVHASINI\\.nuget\\packages\\microsoft.playwright\\1.53.0\\microsoft.playwright.1.53.0.nupkg.sha512",
+    "C:\\Users\\PVHASINI\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512",
+    "C:\\Users\\PVHASINI\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\PVHASINI\\.nuget\\packages\\system.text.encodings.web\\6.0.0\\system.text.encodings.web.6.0.0.nupkg.sha512",
+    "C:\\Users\\PVHASINI\\.nuget\\packages\\system.text.json\\6.0.10\\system.text.json.6.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,4 @@
+C:\Users\PVHASINI\source\repos\RestSharp\obj\Debug\RestSharp.csproj.AssemblyReference.cache
+C:\Users\PVHASINI\source\repos\RestSharp\obj\Debug\RestSharp.csproj.CoreCompileInputs.cache
+C:\Users\PVHASINI\source\repos\RestSharp\obj\Debug\RestSharp.dll
+C:\Users\PVHASINI\source\repos\RestSharp\obj\Debug\RestSharp.pdb
